@@ -18,10 +18,18 @@
     "max_write_off_share": {
       "Серия A": 0.05,
       "Серия B": 0.08,
-      "Серия C": 0.10
+      "Серия C": 0.1
     }
   },
   "reconciliation": {
     "abs_tolerance": 0
+  },
+  "control_report": {
+    "columns": {
+      "workshop": "Мастерская",
+      "product": "Изделие",
+      "produced": "Выпущено",
+      "written_off": "Списано"
+    }
   }
 }
