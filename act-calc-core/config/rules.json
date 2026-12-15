@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "act": {
+    "sheet": "Акт",
+    "workshop_cell": "B2",
+    "date_cell": "B3",
+    "table_header_row": 5,
+    "columns": {
+      "product": "Изделие",
+      "series": "Серия",
+      "unit": "Ед.",
+      "produced": "Выпущено",
+      "written_off": "Списано"
+    },
+    "unit": "шт"
+  },
+  "tolerance": {
+    "max_write_off_share": {
+      "Серия A": 0.05,
+      "Серия B": 0.08,
+      "Серия C": 0.10
+    }
+  },
+  "reconciliation": {
+    "abs_tolerance": 0
+  }
+}
